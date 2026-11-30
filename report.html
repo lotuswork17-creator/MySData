@@ -385,7 +385,7 @@ function showTab(i){
 
 // Load data and boot
 function loadReport(){
-  fetch('./data.json?v='+Date.now())
+  fetch('./data.json',{cache:'no-cache'})
     .then(function(r){ return r.json(); })
     .then(function(d){
       var records = d.records || [];
